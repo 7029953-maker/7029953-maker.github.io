@@ -41,6 +41,18 @@ const LEVELS = [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
       { type: "enemy", kind: "bug", x: 1600, y: groundY },
       { type: "powerup", kind: "healthUp", x: 1600, y: groundY - 50 },
+      { type: "obstacle", kind: "spikes", x: 500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 900, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1300, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1950, y: groundY },
+
+      { type: "enemy", kind: "bug", x: 400, y: groundY },
+      { type: "enemy", kind: "bug", x: 750, y: groundY },
+      { type: "enemy", kind: "bug", x: 1150, y: groundY },
+      { type: "enemy", kind: "bug", x: 1850, y: groundY },
+
+      { type: "powerup", kind: "healthUp", x: 650, y: groundY - 50 },
+      { type: "powerup", kind: "healthUp", x: 1250, y: groundY - 50},
       {
         type: "platform",
         kind: "basicPlatform",
@@ -69,18 +81,16 @@ const LEVELS = [
   },
 ];
 
-const LEVELS = [
-  {
-    name: "Level 1",
-    speed: 2,
-    gameObjects: [
+{ type: "obstacle", kind: "spikes", x: 2100, y: groundY },
+{ type: "obstacle", kind: "spikes", x: 2300, y: groundY },
 
-      { type: "platform", kind: "basicPlatform", x: 400, y: groundY - 60},
-      { type: "platform", kind: "basicPlatform", x: 750, y: groundY - 100},
-      { type: "platform", kind: "basicPlatform", x: 1100, y: groundY - 70},
-    ]
-  }
-]
+{ type: "platform", kind: "basicPlatform", x: 1400, y: groundY - 120 },
+
+{ type: "platform", kind: "healthUp", x: 1750, y: groundY - 50 },
+
+{ type: "enemy", kind: "bug", x: 2000, y: groundY },
+
+{ type: "goal", kind: "flag", x: 2500, y: groundY }
 
 let currentLevel = LEVELS[0];
 let currentLevelIndex = 0;
